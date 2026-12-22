@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /coffee-the-muse/panel.html
+Disallow: /coffee-the-muse/qr.html
+Disallow: /coffee-the-muse/tools/
+Disallow: /coffee-the-muse/offline.html
+Disallow: /coffee-the-muse/worker/
+Disallow: /coffee-the-muse/scripts/
+
+Sitemap: https://codewizardgenius.github.io/coffee-the-muse/sitemap.xml
